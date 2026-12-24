@@ -124,7 +124,7 @@ Most of the sample pages have an image on them somewhere, so the best approach t
 
 
 ## Colors, Fonts, and Style
-Custom styling is not hard but is outside the scope of these intro instructions. Please See the [Xanthan Styling Guide](docs/editing/colors-and-fonts) for details.
+Custom styling is not hard but is outside the scope of these intro instructions. Please See the [Xanthan Styling Guide](docs/reference/colors-and-fonts) for details.
 
 
 ## Using AI to Customize Your Site
@@ -139,8 +139,8 @@ Xanthan is designed to work well with AI assistants. Its named variables, docume
 
 ## Getting Help
 - **Local docs:** the `docs/` folder in your repository has full Xanthan documentation matched to your version
-- **Troubleshooting:** [Common issues and fixes](https://xanthan-web.github.io/xanthan/docs/reference/troubleshooting/)
-- **ScrollStories:** if you want scroll-driven narrative pages with background images, see `scrollstories/` and the [ScrollStory docs](https://xanthan-web.github.io/xanthan/docs/scrollstories/)
+- **Troubleshooting:** [Common issues and fixes](docs/reference/troubleshooting)
+- **ScrollStories:** if you want scroll-driven narrative pages with background images, see `scrollstories/` and the [ScrollStory docs](docs/scrollstories/)
 - **Report issues:** [GitHub Issues](https://github.com/xanthan-web/portfolio-template/issues)
 
 
