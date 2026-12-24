@@ -8,21 +8,46 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- The homepage says why text files last. A sentence in the opening promises a
+  site that still looks the way you left it after ten years alone, and the
+  "Built to last" card explains pages assembled once instead of for each
+  visitor. The FAQ gains "How does this compare to WordPress?", covering
+  upkeep, who the site depends on, moving it, and what a static site gives up.
+  Promises nobody can keep ("no cost, ever", "still work in 2050") give way to
+  what is true now: hosting is free, and the same files publish from another
+  host. Getting Started suggests having a few of your own images to hand, and
+  the README lists all five starter sites under the names the site uses.
 - Screenshots illustrate Amaranth's naming story and the Forest and Trail examples on the
   ScrollStories introduction, using the existing figure component.
 - Three short reading patterns on the ScrollStories introduction: a photograph
   that leaves after its text, a shared frame that fades as its first passage reaches the top,
   and two stops on the Old Spanish Trail map. Each has a “See the text” reveal.
+- Headings inside top-menu dropdowns. `- heading: "Demos"` in
+  `_data/nav-top.yml` prints a small line of capitals above a group of links,
+  and the links under it step in until the next divider or heading. The
+  ScrollStories menu uses one for its three demonstration stories.
 - `layout/source-example.html`, a keyboard-operable disclosure for escaped,
   copyable source that wraps and grows with the page.
 - Story maps accept an optional heading and introduction. `interactive=false`
   also disables route tooltips and marker interactions for passive reading.
+- `layout/editorial-demo.html` takes `part="opening"` or `part="demo"`, so the
+  introduction and the demonstration band can sit apart with other sections
+  between them. Without `part` it renders both, as before. `intro-link-url`
+  and `intro-link-label` put one link under the introduction, so a reader can
+  still reach a demonstration that sits further down the page.
+- `layout/section.html` takes `width="wide"`. Headings and grids in the band
+  run out to the landing-page width and line up with a wide opening or
+  gallery beside it; paragraphs keep the text column's width.
 - `scrollstory/sequence.html` presents photographs and text as part of ordinary
   page scrolling. Images stay in view for their passages; reduced-motion and
   print views show each photograph above its text.
 - `scrollstory/source-demo.html`, an optional editor for teaching pages, with
   editable prose, image order, and text position. It reveals copyable source
   beside a scrolling preview and keeps a static fallback without JavaScript.
+- Stack and grid cards read an optional `alt-text` for their image, the field
+  the gallery grid already uses; without it the title is used, as before.
+  `card-class="h-card--inset"` on `cards/card-stack.html` shows the whole
+  image instead of cropping it, for screenshots and diagrams.
 - Callout type and heading-level selectors in the homepage editor, synchronized
   with its text file. All six heading levels now have visibly different sizes.
 - `layout/profile-intro.html`, a photograph beside a name, a bio, and a row of
@@ -31,6 +56,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   switch without moving any content. Takes an optional `role:` line, a `circle`
   shape for anyone who wants the sidebar's crop, and `level=2` for a page that
   already has an `h1`. Styles live with the other landing bands in `home.css`.
+- Two pages for class projects, in `docs/teaching/`. **Run a Class Project**
+  is for the instructor: what to decide before the first class, how to set the
+  site up, how students work (each forks the site and sends a pull request),
+  what to write on the class's own page, and what to check before merging.
+  **Add Your Work to a Class Site** is for students: get your own copy, make
+  your page, hand it in. These are the steps class sites had each been writing
+  for themselves, so a class now writes only a short page about its own
+  assignment. The documentation index lists both under "Class Projects", and
+  core's Getting Started menu links to them.
 - `nav/gallery-grid.html` takes `variant="masonry"`, which lays tiles out in
   columns and lets each image keep its own proportions instead of cropping
   everything to a square — the difference between a wall of screenshots and a
@@ -58,9 +92,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   class that breaks the map out of the text column.
 
 ### Changed
+- Previewing a site on your own computer takes two files, `Gemfile` and
+  `docker-compose.yaml`, and both now sync to every starter site. The Gemfile
+  names eleven gems, with Jekyll, kramdown and the plugins pinned to the
+  versions GitHub Pages builds with. It replaces the `github-pages` gem, which
+  installed about a hundred to produce the same pages and stopped previews
+  whenever one of them failed to compile.
+  `docker compose up` runs the same Gemfile in a stock Ruby image, for anyone
+  without Ruby, and after the first run it needs no internet connection.
+  Working Locally now teaches that one route, with a short note for people
+  who already have Ruby; it had been recommending a Jekyll 4 image, which is
+  not what GitHub builds with.
 - The ScrollStories introduction keeps the demonstrations and source reveals
   together, with shorter supporting prose. The separate Try page leaves the
   navigation; its old address forwards to the introduction.
+- The three examples on the ScrollStories introduction are cards: the
+  screenshot at left, the title and description beside it, and the whole card
+  a link. They replace a heading, a full-width figure and two paragraphs each.
 - ScrollStory demonstration passages explain how holding an image, changing
   a view, and arranging a sequence shape the reading. The homepage introduces
   its editable examples before the tabs; its Why Xanthan and AI sections use
@@ -69,6 +117,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   top before a scrolling photograph moves away. Optional fade mode changes
   to the following image when the current card reaches the top of the reading area; reduced
   motion keeps an ordinary stacked layout.
+- The homepage gives its reasons before its demonstration. "Why Xanthan?"
+  now follows the opening, "Built for AI collaboration" follows that, and the
+  page-and-text comparison comes after both: the overview first, then the
+  detail. A link under the opening leads straight to the comparison. "Why
+  Xanthan?" is a wide band, so its left edge agrees with the sections around
+  it. The opening's two paragraphs run closer to the headline's width, so
+  the gap between the text and the illustration narrows from 240px to 161px
+  on a 1200px screen.
 - The homepage opens with "Academic websites, shaped by you," a serif headline,
   a distinct lead paragraph, and shorter supporting text. A CC0 photograph of
   xanthan gum sits alongside it, using the existing figure component.
@@ -78,12 +134,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   the same passages and photographs, kept together in Forest's front matter. Both pages
   link to Amaranth's naming story and Hadas Segal's Arkham Asylum essay.
 - The homepage example band uses the same green as the later warm section.
+- The "On this page" list becomes a sidebar at 992px, the width at which the
+  top menu stops being a button, instead of 1100px. Between the two widths a
+  page used to show the full menu above a boxed list that belonged to the
+  small-screen arrangement. The text column narrows to make room where the
+  window is too small for both at full width, and a card grid beside the
+  sidebar stays at two columns until three would each be at least 14rem.
+- Screen widths at which things change are down to three: 992px (the page's
+  arrangement: menu, sidebar, side-by-side editors, landing bands), 768px
+  (a component folds) and 600px (phones). Strays at 640, 850, 960 and 1024px
+  moved to the nearest of these. The opening's illustration now folds at
+  768px with other figures beside text. The Museum theme keeps its own scale.
 - Callouts have explicit type labels, stronger tints, and distinct blue, amber,
   red, and green accents. Their heading-level parameter supports levels 1–6.
   Shared scrolling text panels use the theme's readable card surface.
 - Both visual source editors share a restricted source reader; visitor Liquid
   and HTML are never executed.
 
+- Make Your First Edit gives the `github.dev` fallback inside the step that
+  asks for the `.` key, which is where a reader is when the key does nothing.
+  It used to come after the steps had ended.
+  Its commit steps name the button the browser editor shows, **Commit &
+  Push**, in place of a checkmark and a "Sync Changes" prompt that the editor
+  does not have.
 - The Portfolio screenshot on the starter chooser is a fresh capture of the
   live example, which now opens with the profile block rather than the
   sidebar. Its alt text describes the live site rather than calling it the
@@ -105,6 +178,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   was paying for a permanent column it never used, and on a phone it stacked
   above the content and pushed the homepage text below the fold. The sidebar,
   its layout, and its demo page all remain for sites that want them.
+- The sync sends class documentation only where there is a class. `portfolio`
+  and `scrollstory` are sites with one author and no longer receive
+  `docs/teaching/`; every other starter does. The documentation index shows
+  its "Class Projects" section only where those pages exist. Before it writes
+  anything, the sync checks that no other shipped page links into the folder
+  and stops with that page's name if one does, so neither starter can be
+  handed a dead link.
 - The Object Collection starter site is selectable on both chooser pages. It
   was listed but disabled while its repository was empty; the repository is
   filled, published, and syncing, so the "coming soon" label, the disabled
@@ -115,12 +195,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Dakota. `start-coords` replaces `start_coords`, which is still read.
 - Popups are built from `thumbnail` before `header-image`, and their text is
   escaped rather than written into markup as-is.
+- The starter that is one scrolling narrative is called **ScrollStory** on the
+  chooser pages and in the docs, where it was "Single Story". The repository,
+  its address and the starter's own Instructions page already used that name,
+  so the label was one more thing to match up. Where it sits beside the
+  format's name, the sentence says "the ScrollStory starter".
 - `map.css` is linked from `html/html-head.html` with every other component
   stylesheet, and holds the popup styles that `nav/map.html` had been
   duplicating in an inline `<style>` block. The map layout no longer links it,
   and a map now looks the same on any layout.
 
 ### Removed
+- The committed `Gemfile.lock`, and the `Dockerfile` the old Docker setup was
+  built from. The lock is now gitignored and written by Bundler on each
+  computer. A shared copy went stale against the gems people had installed,
+  which stopped `bundle exec` from starting. The sync deletes both files from
+  the starter sites.
 - The **Sapling** sample ScrollStory. The examples now come in two tiers —
   Seedling for a plain typographic essay, Forest for the whole scrollybox
   toolkit — with the story map (Trail) alongside them rather than as a step in
@@ -129,9 +219,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   did not. Seedling's closing links now point at Forest.
 
 ### Fixed
+- Site search works on published sites. `assets/search-index.json` wrote a
+  comma after every entry except the loop's last, so when the last page in the
+  loop was one the index leaves out, the entry before it kept its comma, the
+  file was not valid JSON, and search stopped working. GitHub Pages sets that
+  up unprompted, by turning Markdown files without front matter into pages.
+  The index was invalid on core and on all five starter sites. The comma now
+  goes before each entry after the first.
 - Story maps follow the last passage reached during fast scrolling and page
   jumps. Going back restores earlier overlay images and opacity as well as
   the map's position and scale.
+- The before/after slider and the carousel on the Images reference page
+  pointed at four photographs that are no longer in the repository, so both
+  demonstrations showed broken images. They use Forest's photographs now.
 - Background image changes follow the last marker passed, including during
   fast scrolling, keyboard navigation, and jumps to an anchor. A one-pixel
   marker could previously skip the observer's narrow trigger band.
@@ -159,6 +259,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   and both now work.
 - `helpers/image-path.html` no longer treats an internal path as an external URL
   just because the filename contains the letters `http`.
+- Links to Xanthan's repository and documentation go to their current
+  addresses. The repository moved from `xanthan-web/xanthan` to
+  `xanthan-web/xanthan-web.github.io`, which moved the site from
+  `xanthan-web.github.io/xanthan/` to `xanthan-web.github.io/`, and the old
+  addresses return 404. That broke the footer links on every Xanthan site, the
+  README's documentation links, and the repository icon in core's top menu.
+  Getting Started used core's old address to show how a repository name
+  becomes a web address; it now uses the Portfolio starter's.
 
 ## [1.2.0] - 2026-03-04
 

@@ -9,7 +9,7 @@ summary: Documentation for your Xanthan site, matched to the code in this reposi
 
 # Documentation
 
-This documentation is bundled with your site and matches the version of Xanthan code you're running. For the latest updates, visit [xanthan-web.github.io/xanthan](https://xanthan-web.github.io/xanthan/).
+This documentation is bundled with your site and matches the version of Xanthan code you're running. For the latest updates, visit [xanthan-web.github.io](https://xanthan-web.github.io/).
 
 ---
 
@@ -23,6 +23,19 @@ From zero to a live site in 15 minutes. Choose a template, create your repositor
 {% endunless %}{% endfor %}
 
 ---
+
+{% assign class_pages = site.pages | where_exp: "pg", "pg.path contains 'docs/teaching/'" | sort: "path" %}
+{% if class_pages.size > 0 %}
+## Class Projects
+
+One site, many contributors. What an instructor decides and sets up, and the steps students follow to add their work.
+
+{% for pg in class_pages %}
+- [{{ pg.title }}]({{ pg.url | prepend: site.baseurl }})
+{% endfor %}
+
+---
+{% endif %}
 
 ## ScrollStories
 

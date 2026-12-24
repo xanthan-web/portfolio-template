@@ -12,6 +12,8 @@ summary: Create your Xanthan site in 10 minutes with this step-by-step guide.
 {: .lede}
 **A live website in 10 minutes.** Everything happens in your browser: nothing to install, and no coding or web experience needed. The one thing you'll need is a free GitHub account, and Step 2 walks you through making one. By the end you'll have a site on the open web and enough of a feel for how it works to start making it your own.
 
+Worth having nearby: five or six images from your own work---photographs, scans, a headshot. You won't need them to create the site, but they are what turn the sample into yours once you start editing.
+
 ---
 
 ## Step 1: Choose your starter site
@@ -77,7 +79,7 @@ document.addEventListener('DOMContentLoaded', function() {
     },
     {
       id: 'scrollstory',
-      name: 'Single Story',
+      name: 'ScrollStory',
       description: 'A StoryMaps-style site for an immersive scrolling narrative, built from editable text files instead of a proprietary platform.',
       repoName: 'xanthan-web/scrollstory-template',
       repoUrl: 'https://github.com/xanthan-web/scrollstory-template',
@@ -271,7 +273,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 Rather than start from scratch, you'll copy a complete working site with example content. GitHub calls this using a template, so that's the wording on the button.
 
-1. Go to the <a href="https://github.com/xanthan-web/xanthan" class="template-repo-link" target="_blank" rel="noopener">template repository</a>
+1. Go to the <a href="https://github.com/xanthan-web/xanthan-web.github.io" class="template-repo-link" target="_blank" rel="noopener">template repository</a>
 2. Click the green **"Use this template"** button (upper right)
 3. Select **"Create a new repository"** from the dropdown
 
@@ -306,11 +308,11 @@ sarah-martinez.github.io
 <div class="template-guidance class-project object-collection museum-exhibit scrollstory" style="display: none;">
 {:/nomarkdown}
 
-Your repository name becomes part of your website address, so choose something simple and descriptive. This site is a Xanthan site itself: its repository is named `xanthan` under the `xanthan-web` account, which is why it lives at
+Your repository name becomes part of your website address, so choose something simple and descriptive. The Xanthan starter sites work the same way. The portfolio starter's repository is named `portfolio-template` under the `xanthan-web` account, which is why it lives at
 
 ```
 https://ACCOUNT.github.io/REPOSITORY/
-https://xanthan-web.github.io/xanthan/
+https://xanthan-web.github.io/portfolio-template/
 ```
 
 **Naming rules:**
@@ -400,7 +402,7 @@ text="
 
 ## Your site is live
 
-You now have a website on the open web, built from plain text files under your control. Every change you make is versioned---you can always undo mistakes---and the whole thing runs on infrastructure that's free, open, and not going anywhere.
+You now have a website on the open web, built from plain text files under your control. Every change you make is versioned---you can always undo mistakes---and hosting it costs nothing. If that ever changes, the files are yours to publish somewhere else.
 
 This is the same workflow professional developers use daily. The tools are just text files and version control---nothing proprietary, nothing you can't take with you.
 
