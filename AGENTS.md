@@ -71,7 +71,7 @@ For example: "Make the change, then tell me what you did. I'll push myself."_
 
 ### What this site is
 
-A personal or academic website built on [Xanthan](https://xanthan-web.github.io/xanthan/):
+A personal or academic website built on [Xanthan](https://xanthan-web.github.io/):
 pages written in Markdown, built by Jekyll, hosted on GitHub Pages. Bootstrap
 handles layout, CSS custom properties control every color and font, and Liquid
 includes supply the components. There is no Node, no build step of its own,
@@ -244,4 +244,4 @@ Trust it over what you remember about Xanthan or about Jekyll in general.
 - `docs/scrollstories/`: scroll-driven essays. This is an advanced feature, so
   start from an example in `scrollstories/` rather than writing one from scratch.
 
-The same documentation is online at <https://xanthan-web.github.io/xanthan/docs/>.
+The same documentation is online at <https://xanthan-web.github.io/docs/>.
