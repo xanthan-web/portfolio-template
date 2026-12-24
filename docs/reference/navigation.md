@@ -88,6 +88,25 @@ Horizontal lines inside a dropdown help organize long menus:
       url: "/reference/working-locally"
 ```
 
+### Adding headings
+
+A heading labels a group of links inside a dropdown. It appears as a small line of capitals, and the links under it step in slightly so they read as its group. A heading is a label, not a link. The group ends at the next divider or the next heading.
+
+```yaml
+- title: "ScrollStories"
+  items:
+    - title: "What ScrollStories Are"
+      url: "/docs/scrollstories/"
+
+    - divider: true
+
+    - heading: "Demos"
+    - title: "Seedling: A Simple Essay"
+      url: "/scrollstories/seedling"
+    - title: "Trail: A Story Map"
+      url: "/scrollstories/trail"
+```
+
 ### Editing the menu in GitHub
 
 The top menu is controlled by one data file, `_data/nav-top.yml`.
@@ -323,7 +342,7 @@ These fields are read from each page or data item to populate the card:
 | `thumbnail` | Stack, Grid, Gallery Grid | Path to the card or gallery image. |
 | `position` | All | Sort order. Lower numbers appear first. |
 | `tags` | Stack, Grid | Tag pills at the bottom of the card. |
-| `alt-text` | Gallery Grid | Optional image alt text. If absent, the title is used. |
+| `alt-text` | Stack, Grid, Gallery Grid | Optional description of the image for screen readers. If absent, the title is used. |
 | `link` | All | Override URL. Useful for external links. If absent, uses `url`. |
 
 ---
@@ -343,7 +362,7 @@ These fields are read from each page or data item to populate the card:
 | `cards` | (required) | The list of page or data objects to display |
 | `show-tags` | `true` | Whether to show tag pills |
 | `tag-data` | `false` | Add `data-tags` attributes for JavaScript tag filtering |
-| `card-class` | — | Additional CSS class added to each card |
+| `card-class` | — | Additional CSS class added to each card. `h-card--inset` shows the whole image instead of cropping it to fill the card's left edge, which suits screenshots and diagrams |
 
 **`card-grid.html`** --- vertical image-top grid:
 
