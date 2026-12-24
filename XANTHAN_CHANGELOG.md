@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- The FAQ answers "What if GitHub goes away?". The site promised that the same
+  files publish from another host but never said how to keep a copy, and
+  someone who edits only in the browser has their only copy on GitHub. The
+  entry gives the three clicks that download every file, points to the
+  Wayback Machine for a snapshot of the published pages, names other hosts
+  that build Jekyll sites, and says what does not move: the `github.io`
+  address.
 - The homepage says why text files last. A sentence in the opening promises a
   site that still looks the way you left it after ten years alone, and the
   "Built to last" card explains pages assembled once instead of for each
@@ -185,6 +192,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   anything, the sync checks that no other shipped page links into the folder
   and stops with that page's name if one does, so neither starter can be
   handed a dead link.
+- The homepage's "Built to last" card says what the alternative is and what it
+  costs. A WordPress or Omeka site is a program that builds each page from a
+  database on every visit, and it needs updating for as long as the site is
+  online; a Xanthan site is built once, each time you change it. The card used
+  to say that many websites are "assembled afresh for each visitor", which
+  named nothing a reader could picture, and it promised "nothing to patch"
+  where the honest claim is far less to look after.
 - The Object Collection starter site is selectable on both chooser pages. It
   was listed but disabled while its repository was empty; the repository is
   filled, published, and syncing, so the "coming soon" label, the disabled
@@ -219,6 +233,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   did not. Seedling's closing links now point at Forest.
 
 ### Fixed
+- The three examples in the homepage's "A page, and the text behind it" are
+  chosen with buttons: an outline for each, filled for the one on show. They
+  were underlined words on the band, which read as labels, so the second and
+  third examples went unseen.
+- The About page and the contributing guide send questions and feature ideas
+  to the issue tracker. Both linked to GitHub Discussions, which is not
+  switched on for this repository, so the links ended at "page not found".
 - Site search works on published sites. `assets/search-index.json` wrote a
   comma after every entry except the loop's last, so when the last page in the
   loop was one the index leaves out, the entry before it kept its comma, the
