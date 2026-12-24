@@ -99,6 +99,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   class that breaks the map out of the text column.
 
 ### Changed
+- Start Your Own Story is a numbered path around a story short enough to
+  paste: make a page, paste in twenty-five lines, publish, then put in your
+  own picture. It used to tell readers to copy Forest, 370 lines that use
+  every component, and delete what they did not need, without saying how to
+  copy a folder in the browser editor. The pasted story uses a photograph
+  every starter already has, so it works before a word is changed. The
+  first AI prompt now asks for one small change to the page the reader has
+  just made. The demos and the advice to read as a visitor follow the steps.
+- The homepage's "Built for AI collaboration" section opens with what the
+  reader gains: an author doesn't set their own type, and an assistant lets
+  your hours go to the argument and the sources instead of the layout code.
+  It used to open with the mechanism, a shared vocabulary of named parts,
+  which is now the second paragraph's explanation of why the request works.
+  The closing line says the code is there to learn from when you want it and
+  no longer has to come first.
 - Previewing a site on your own computer takes two files, `Gemfile` and
   `docker-compose.yaml`, and both now sync to every starter site. The Gemfile
   names eleven gems, with Jekyll, kramdown and the plugins pinned to the
