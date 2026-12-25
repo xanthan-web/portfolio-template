@@ -8,6 +8,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- The homepage demonstration has a fourth view, Change the fonts. It shows
+  the two lines of a theme stylesheet that set the heading and body fonts,
+  and editing a font name restyles the sample passage. The editor accepts
+  only those two settings and lists of font names, and applies them to that
+  one preview. Below 992px the four buttons sit two by two.
 - The FAQ answers "What if GitHub goes away?". The site promised that the same
   files publish from another host but never said how to keep a copy, and
   someone who edits only in the browser has their only copy on GitHub. The
@@ -99,6 +104,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   class that breaks the map out of the text column.
 
 ### Changed
+- The homepage explains its name in the caption under the photograph of
+  xanthan gum, where the question comes up, and no longer gives it a section
+  of its own near the bottom of the page.
 - The pages a newcomer reads first are rewritten in a warmer, plainer voice:
   the homepage, About, the FAQ, the Documentation index, Create Your Site,
   Choose a Starter Site, Make Your First Edit, Add an Image, Start Your Own
