@@ -11,7 +11,7 @@ Paste this file into an AI assistant (Claude, ChatGPT, etc.) before asking for h
 
 ## What This Is
 
-This is a Jekyll static site built on the **Xanthan** framework, hosted on GitHub Pages. It uses Bootstrap for layout, Liquid for templating, and a CSS custom-property design system for all visual styling. No build tools, no JavaScript frameworks.
+This is a Jekyll static site built on the **Xanthan** framework, hosted on GitHub Pages. It uses Liquid for templating and its own CSS, with custom properties for all visual styling. There is no Bootstrap or other CSS framework, no build tools, and no JavaScript framework.
 
 ---
 
