@@ -137,7 +137,7 @@ without `.md`, with a leading slash: `/research`, not `/research.md`. The nav
 adds `baseurl` itself, so don't write it into the URL.
 
 **Site settings** live in `_config.yml`: `title` (shown in the nav bar and the
-browser tab), `author`, `description`, `baseurl`, `search`, `analytics_id`, and
+browser tab), `author`, `description`, `search`, `analytics_id`, and
 `theme_css` once a theme is chosen. A local preview has to be restarted before
 it picks up changes to this file.
 
@@ -206,12 +206,11 @@ instead of guessing.
 - GitHub Pages builds the site with the `github-pages` gem: Jekyll 3, in safe
   mode, with GitHub's fixed set of plugins. Don't add gems to the `Gemfile` or
   plugins to `_config.yml`, because GitHub will not run them.
-- `baseurl` must be the repository name with a leading slash (`/my-site`), or
-  empty when the repository is named `USERNAME.github.io`. A wrong `baseurl`
-  gives a site with no styling and broken links. Don't add a `url:` line, since
-  GitHub supplies it.
+- Leave `url` and `baseurl` out of `_config.yml`. GitHub supplies both when it
+  builds the site, and a `baseurl` that does not match the repository's name
+  gives a site with no styling and broken links.
 - To preview locally, run `bundle exec jekyll serve` and open
-  `http://localhost:4000<baseurl>/`, or use `docker compose up`.
+  `http://localhost:4000/`, or use `docker compose up`.
   `docs/reference/working-locally.md` covers setup.
 - **Before you report a change as done, run `bundle exec jekyll build`** and
   confirm it finishes without errors. Then look at the page you changed in a

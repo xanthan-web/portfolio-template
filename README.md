@@ -26,7 +26,7 @@ Full walkthrough: [Getting Started Guide](https://xanthan-web.github.io/docs/get
 
 The template files divide into two categories:
 
-**Synced from Xanthan** (updated automatically — don't edit these directly):
+**Xanthan's** (best left alone, so that you can replace them with a newer version later):
 - `_includes/` — All components
 - `_layouts/` — Page layouts
 - `assets/css/`, `assets/js/` — Stylesheets and scripts
@@ -62,7 +62,7 @@ This template is one of five maintained distributions of the [Xanthan](https://g
 | [Museum Exhibit](https://github.com/xanthan-web/museum-exhibit-template) | Objects curated into themed rooms, with essays and guided routes |
 | [ScrollStory](https://github.com/xanthan-web/scrollstory-template) | Single immersive scrolling narrative |
 
-Framework updates sync automatically from the main Xanthan repository. `XANTHAN_CHANGELOG.md` tracks what changed with each sync.
+Your copy is yours, and it stays as it is: later changes to Xanthan do not reach it. [Site Structure](https://xanthan-web.github.io/docs/reference/site-structure#getting-a-newer-version-of-xanthan) explains how to bring in a newer version if you want one. `XANTHAN_CHANGELOG.md` lists what has changed in the framework.
 
 ## License
 

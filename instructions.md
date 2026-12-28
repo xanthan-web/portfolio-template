@@ -27,14 +27,14 @@ Be sure you have completed the setup instructions at [https://xanthan-web.github
 - Make sure you're on your portfolio repository page on GitHub (where the code files are, not your portfolio website itself) 
 - Press the `.` (period) key to go into Editor Mode
 - Close the README file that opens by default
-- From the list of files on the left, click on `index.md` and replace the placeholder name and bio paragraph with your own. 
+- From the list of files on the left, click on `index.md`. Change the `title` at the top to your name, and replace the paragraph that begins "This is your homepage" with two or three sentences of your own. Your photo, name and bio are kept in another file, which is Step 3.
 - The card links at the bottom are generated automatically — leave that code in place. The image and text in the cards come from the actual pages on your site.
 
 
 ## Step 2: Commit your changes to rebuild your site
 - On the very left of the page is a column of icons; click the one that looks like a network and has a blue circle on it
 - There's a message box that you can ignore; click the `Don't show again` link.
-- Type in a commit message (for instance, "create new essay folder")
+- Type in a commit message (for instance, "Rewrite homepage introduction")
 - Click the green `Commit & Push` button
 - Your site is now rebuilding! 
 
@@ -67,7 +67,7 @@ Open each page and replace the placeholder content with your own. Each page has 
 To remove a page from your site: delete the file and remove its entry from `_data/nav-top.yml`.
 
 
-Everything else is optional for for later. You now know how to do basic editing. If you can cut and paste, you can make your site anything you want. A few common next steps are listed below, but can happen anytime.
+Everything else is optional, and can wait. You now know how to do basic editing. If you can cut and paste, you can make your site anything you want. A few common next steps are listed below.
 
 
 ## Add New Pages
@@ -79,7 +79,7 @@ To add a page like a standard "About" page:
 
 ```yaml
 ---
-title: Writing
+title: About
 layout: base
 homepage: true
 position: 5
@@ -98,14 +98,12 @@ If you don't want your new page to appear as a card on your homepage, change `tr
   url: /about
 ```
 
-Your title (what appears on the nav bar) does not have to be the same as your filename. But the url field has to match your filename exactly, NOT including the extension (so put `/about` not `/about/md`).
-
-If you want your new page to appear as a card on the homepage, you just need to add a little metadata to youe
+Your title (what appears on the nav bar) does not have to be the same as your filename. But the url field has to match your filename exactly, NOT including the extension (so put `/about`, not `/about.md`).
 
 
 
 ## Working with Images
-Most of the sample pages have an image on them somewhere, so the best approach to adding an image to one of your pages is to copy the code that displays the image an adapt it.
+Most of the sample pages have an image on them somewhere, so the best approach to adding an image to one of your pages is to copy the code that displays the image and adapt it.
 
 - Upload an image to `assets/images/`
 - To display images (as you can see from the sample pages), we use Xanthan's `figure` component. You can copy and paste an example from an existing page or use this generic snippet:
