@@ -72,9 +72,9 @@ For example: "Make the change, then tell me what you did. I'll push myself."_
 ### What this site is
 
 A personal or academic website built on [Xanthan](https://xanthan-web.github.io/):
-pages written in Markdown, built by Jekyll, hosted on GitHub Pages. Bootstrap
-handles layout, CSS custom properties control every color and font, and Liquid
-includes supply the components. There is no Node, no build step of its own,
+pages written in Markdown, built by Jekyll, hosted on GitHub Pages. Xanthan's
+own CSS handles layout, custom properties control every color and font, and
+Liquid includes supply the components. There is no Bootstrap, no Node, no build step of its own,
 and no JavaScript framework.
 
 The owner is the editor and you are the typesetter. Most owners are not web
