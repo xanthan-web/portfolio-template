@@ -24,8 +24,8 @@ This is a Jekyll static site built on the **Xanthan** framework, hosted on GitHu
 | `research.md`, `teaching.md`, `creative.md`, `cv.md` | Content pages |
 | `_data/nav-top.yml` | Top navigation links (YAML list) |
 | `_data/nav-profile.yml` | Profile photo, name, role, bio, social links |
-| `assets/css/base.css` | All CSS variables — edit here to change colors/fonts |
-| `assets/css/themes/` | Optional full theme overrides |
+| `assets/css/base.css` | Xanthan's default CSS variables — read it, don't edit it |
+| `assets/css/themes/` | Theme files — the owner's colors and fonts go in one of their own here |
 | `_includes/` | Reusable components (figure, jumbotron, etc.) |
 | `_layouts/` | Page templates (`base`, `nav-profile`) |
 | `docs/` | Full Xanthan documentation |
@@ -88,7 +88,7 @@ Icon values use Font Awesome 5 class names (`fas fa-envelope`, `fab fa-twitter`,
 
 ## CSS Design System
 
-All colors, fonts, and spacing are controlled by CSS custom properties in `assets/css/base.css`. **Never hardcode hex values in page content** — change the variables instead.
+All colors, fonts, and spacing are controlled by CSS custom properties. The defaults are in `assets/css/base.css`. **Put changes in the owner's own theme file, not in `base.css`:** a file such as `assets/css/themes/my-theme.css`, switched on with `theme_css: my-theme` in `_config.yml`. Make one if there isn't one. If `theme_css` already names a theme that came with Xanthan, copy that file under a new name and change the copy. **Never hardcode hex values in page content** — set the variables instead.
 
 Key variables (in `:root`):
 
@@ -124,7 +124,7 @@ Named palette colors (defined above the semantic variables):
 --amber: #f59e0b;
 ```
 
-To change the site's color scheme, reassign the semantic variables to new values in `:root` — or point them at new palette color names you define. Do not change the named palette colors directly; map semantic variables to them.
+To change the site's color scheme, set the semantic variables to new values in the theme file's `:root` — or define new palette color names there and point the semantic variables at them. Do not redefine Xanthan's own palette names.
 
 **Pre-built themes** in `assets/css/themes/` (e.g. `dark-energy.css`, `terra-cotta.css`) show the complete override pattern.
 
