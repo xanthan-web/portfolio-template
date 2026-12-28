@@ -19,7 +19,7 @@ This is a Jekyll static site built on the **Xanthan** framework, hosted on GitHu
 
 | File / Folder | Purpose |
 |---|---|
-| `_config.yml` | Site title, author, URL, baseurl, analytics |
+| `_config.yml` | Site title, author, description, search, analytics |
 | `index.md` | Homepage — text intro + auto-generated card stack |
 | `research.md`, `teaching.md`, `creative.md`, `cv.md` | Content pages |
 | `_data/nav-top.yml` | Top navigation links (YAML list) |
