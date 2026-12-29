@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- A monthly check on the pictures of GitHub in the guides. It watches the
+  wording on GitHub's help pages, asks for a look by eye before each semester,
+  and opens an issue when either needs attention. For maintainers; it is not
+  copied to the starters.
 - A collection can be built from a spreadsheet. The new **Import Collection**
   job in the Actions tab reads a Google Sheet, or a CSV file, and writes one
   page for each row into `objects/`. The facts at the top of each page come
@@ -191,6 +195,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   class that breaks the map out of the text column.
 
 ### Changed
+- The homepage no longer has a button in its opening that skips down to the
+  demonstration, past the reasons for using Xanthan.
 - Create Your Site and the student guide for class sites have pictures of each
   place to click. Both name GitHub's buttons as they now read, and the student
   guide explains the second step of sending a pull request.
@@ -449,6 +455,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   did not. Seedling's closing links now point at Forest.
 
 ### Fixed
+- The opening of The Old Spanish Trail is darker, so its title and subtitle can
+  be read over the map. The small line above the title is gone.
 - A background switch no longer prints a thin colored line across the text at
   the point where the picture changes.
 - Tables in the guides no longer print a long first column over the one
