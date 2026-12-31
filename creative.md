@@ -20,6 +20,7 @@ To rename this page, change the `title` field in the front matter above and upda
   image-width="45%"
   caption="Add an image that represents this work. Delete this component if you don't need it."
   image-path="/assets/images/ai-created-kinetic-sculpture.png"
+  alt-text="Describe what your picture shows"
 %}
 
 Write a paragraph or two introducing what this page is about. This is a good page to experiment with Xanthan's image components — `figure` (a centered image) and `figure-wrap` (an image beside text) both work well for portfolio-style pages with lots of visual content.

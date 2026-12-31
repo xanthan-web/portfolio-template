@@ -19,6 +19,7 @@ search: true    # set to false to disable site search
 exclude:
   - AGENTS.md
   - CLAUDE.md
+  - XANTHAN_CHANGELOG.md
   - .sass-cache
   - .jekyll-cache
   - gemfiles

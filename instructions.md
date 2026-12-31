@@ -25,17 +25,17 @@ Be sure you have completed the setup instructions at [https://xanthan-web.github
 
 ## Step 1: Update Your Homepage (`index.md`)
 - Make sure you're on your portfolio repository page on GitHub (where the code files are, not your portfolio website itself) 
-- Press the `.` (period) key to go into Editor Mode
+- Press the `.` (period) key to go into Editor Mode. If nothing happens, change `github.com` to `github.dev` in the address bar
 - Close the README file that opens by default
 - From the list of files on the left, click on `index.md`. Change the `title` at the top to your name, and replace the paragraph that begins "This is your homepage" with two or three sentences of your own. Your photo, name and bio are kept in another file, which is Step 3.
+- Open `_config.yml` and change the words after `title:` to your name as well. That is the name in the menu bar on every page. Change `author:` and `description:` while you are there.
 - The card links at the bottom are generated automatically — leave that code in place. The image and text in the cards come from the actual pages on your site.
 
 
 ## Step 2: Commit your changes to rebuild your site
-- On the very left of the page is a column of icons; click the one that looks like a network and has a blue circle on it
-- There's a message box that you can ignore; click the `Don't show again` link.
-- Type in a commit message (for instance, "Rewrite homepage introduction")
-- Click the green `Commit & Push` button
+- At the far left is a column of icons. Click **Source Control**, the one that looks like a branch and shows the number of files you have changed
+- In the box at the top, type a short message (for instance, "Rewrite homepage introduction")
+- Click the blue `Commit & Push` button. If a blue-green note is covering it, close the note with its ×
 - Your site is now rebuilding! 
 
 
@@ -52,7 +52,7 @@ Your name, photo, bio, and links sit at the top of the homepage, in the block ab
 
 **Prefer a round photo?** Change that line to `{% raw %}{% include layout/profile-intro.html shape="circle" %}{% endraw %}`.
 
-**Want the old left sidebar instead?** Xanthan still ships it. Delete the include line and change the homepage's front matter from `layout: base` to `layout: nav-profile`; it reads the same `_data/nav-profile.yml`. It puts your profile in a permanent left column on whichever pages use that layout, which is worth it if your links belong on every page and not otherwise.
+**Want the old left sidebar instead?** Xanthan still ships it. Delete the include line and change the homepage's front matter from `layout: base` to `layout: nav-profile`; it reads the same `_data/nav-profile.yml`. It puts your profile in a permanent left column on whichever pages use that layout, which is worth it if your links belong on every page and not otherwise. To have it beside every page at once, add `profile_sidebar: true` to `_config.yml` instead.
 
 
 ## Step 4: Edit Your Content Pages

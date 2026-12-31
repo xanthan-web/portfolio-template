@@ -96,7 +96,7 @@ Key variables (in `:root`):
 /* Backgrounds */
 --bg-page: var(--warm-white);
 --bg-card: var(--warm-light);
---bg-nav: var(--sage);
+--bg-nav: var(--sage-deep);
 
 /* Text */
 --text-body: var(--sage-dark);
@@ -108,7 +108,7 @@ Key variables (in `:root`):
 --accent-border: var(--golden-clay);
 
 /* Fonts */
---font-heading: 'Inter', sans-serif;
+--font-heading: 'Space Grotesk', 'Inter', sans-serif;
 --font-body: 'Source Sans 3', sans-serif;
 --font-serif: 'Lora', serif;
 ```
