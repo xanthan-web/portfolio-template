@@ -92,7 +92,7 @@ more precise with their next request.
 | `_config.yml` | `assets/css/` and `assets/js/`, except a theme file the owner made |
 | `_data/nav-top.yml`, `_data/nav-profile.yml` | `docs/`, `scrollstories/` |
 | `assets/images/`, except the folders in the next column | `assets/images/backgrounds/`, `site/`, `gallery/`, `maps/`; `assets/data/` |
-| `assets/css/themes/<their-theme>.css` | `Gemfile`, `.gitignore`, `XANTHAN_CHANGELOG.md`, `scripts/`, `.github/workflows/optimize-images.yml` |
+| `assets/css/themes/<their-theme>.css` | `Gemfile`, `.gitignore`, `XANTHAN_CHANGELOG.md`, `tags.md`, `scripts/`, `.github/workflows/` |
 
 Everything in the right-hand column comes from the Xanthan framework. Taking a
 newer version of Xanthan replaces those folders wholesale, so an edit there is
@@ -183,7 +183,8 @@ it picks up changes to this file.
 - **Put the owner's styling in a theme file, not in `base.css`.** Copy
   `assets/css/themes/simple-theme.css` to `assets/css/themes/<name>.css`,
   override the variables there, and set `theme_css: <name>` in `_config.yml`.
-  The ready-made themes are `canyon-wall`, `dark-energy` and `terra-cotta`. See
+  The ready-made themes are `canyon-wall`, `dark-energy`, `terra-cotta`, `folio`,
+  `studio` and `poster`. See
   `docs/reference/themes.md` and `docs/reference/colors-and-fonts.md`.
 - Themes override the semantic variables. Don't hardcode hex colors in pages or
   in rules, and don't use the raw palette names (`--sage`, `--golden-clay`)

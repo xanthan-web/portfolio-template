@@ -19,7 +19,7 @@ Full walkthrough: [Getting Started Guide](https://xanthan-web.github.io/docs/get
 ### Sample Content
 - **Homepage** — Introduction, bio, featured work
 - **CV/Resume** — Academic or professional CV
-- **Project pages** — Sample essays and work examples
+- **Research, Teaching and Creative Work pages** — Sample text to replace with your own
 - **Profile block** — Photo, name, bio, and social links at the top of the homepage
 
 ### Framework Files
